@@ -1,8 +1,14 @@
 Welcome to the Swift-eNABLE wiki!
 
 How it works:
-
 In order to keep this project moving there are four main jobs that need to be done.
+
+* Outreach: Trying to find people who are in need of a prosthetic (preferably in the area).
+* Design: Sizing and scaling the hands to where they will fit the recipient's needs. If you think of any improvements that could be made to the current designs feel free to make them and run them by us and we'll let you what we think!
+* Print: 3D print the parts for the prosthetics.
+* Assembly: Assemble the printed parts and complete the prosthetic.
+
+How to get involved:
 
 Plenty of useful links and information are included below!
 
