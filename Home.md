@@ -8,7 +8,7 @@ In order to keep this project moving there are four main jobs that need to be do
 * Print: 3D print the parts for the prosthetics.
 * Assembly: Assemble the printed parts and complete the prosthetic.
 
-How to get involved:
+How to get involved: If you would like to be a part of this project please email me at creagan@swiftengineering.com with the jobs you want to do.
 
 Plenty of useful links and information are included below!
 
