@@ -1,5 +1,8 @@
 Welcome to the Swift-eNABLE wiki!
 
+How the project started:   
+Here at Swift we do a lot of robotics work and research. While researching prosthetics we came across the enable program and saw it as a great opportunity to help those in need of hands. Now we want to work with the local STEM community in order to deliver as many hands as possible over the summer.
+
 How it works:
 In order to keep this project moving there are four main jobs that need to be done.
 
