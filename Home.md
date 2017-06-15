@@ -1,5 +1,9 @@
 Welcome to the Swift-eNABLE wiki!
 
+How it works:
+
+In order to keep this project moving there are four main jobs that need to be done.
+
 Plenty of useful links and information are included below!
 
 Free CAD:
